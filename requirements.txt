@@ -1,0 +1,8 @@
+pypdf
+torch==2.2.2
+numpy<2
+transformers==4.44.2
+sentence-transformers==3.0.1
+faiss-cpu
+google-genai>=2.12.1,<3
+python-dotenv
